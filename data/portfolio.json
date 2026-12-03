@@ -152,7 +152,7 @@
       "score": 95,
       "gain_pct": 2.826,
       "days_held": 34,
-      "trailing_active": true
+      "trailing_active": false
     },
     {
       "ticker": "NDIA.MI",
@@ -4225,5 +4225,5 @@
       "trailing_active": false
     }
   ],
-  "updated": "2026-12-03T16:27:27.639806+00:00"
+  "updated": "2026-12-03T20:00:23.724666+00:00"
 }
