@@ -19,7 +19,7 @@
       "atr_entry": 0.0425,
       "score": 95,
       "gain_pct": 1.791,
-      "days_held": 245,
+      "days_held": 246,
       "trailing_active": false
     },
     {
@@ -41,7 +41,7 @@
       "atr_entry": 0.0329,
       "score": 95,
       "gain_pct": 1.517,
-      "days_held": 245,
+      "days_held": 246,
       "trailing_active": false
     },
     {
@@ -107,7 +107,7 @@
       "atr_entry": 0.3445,
       "score": 47,
       "gain_pct": 0.887,
-      "days_held": 23,
+      "days_held": 24,
       "trailing_active": false
     },
     {
@@ -129,7 +129,7 @@
       "atr_entry": 0.3064,
       "score": 92,
       "gain_pct": 5.347,
-      "days_held": 16,
+      "days_held": 17,
       "trailing_active": true
     },
     {
@@ -151,7 +151,7 @@
       "atr_entry": 1.0372,
       "score": 66,
       "gain_pct": 0.321,
-      "days_held": 11,
+      "days_held": 12,
       "trailing_active": false
     },
     {
@@ -173,7 +173,7 @@
       "atr_entry": 0.4586,
       "score": 94,
       "gain_pct": 1.798,
-      "days_held": 9,
+      "days_held": 10,
       "trailing_active": false
     },
     {
@@ -195,7 +195,7 @@
       "atr_entry": 0.0981,
       "score": 92,
       "gain_pct": 0.723,
-      "days_held": 7,
+      "days_held": 8,
       "trailing_active": false
     },
     {
@@ -217,7 +217,7 @@
       "atr_entry": 1.7053,
       "score": 89,
       "gain_pct": 0.266,
-      "days_held": 7,
+      "days_held": 8,
       "trailing_active": false
     },
     {
@@ -239,7 +239,7 @@
       "atr_entry": 1.5178,
       "score": 94,
       "gain_pct": 5.811,
-      "days_held": 3,
+      "days_held": 4,
       "trailing_active": true
     },
     {
@@ -261,7 +261,7 @@
       "atr_entry": 0.1073,
       "score": 78,
       "gain_pct": -1.767,
-      "days_held": 2,
+      "days_held": 3,
       "trailing_active": false
     },
     {
@@ -283,7 +283,7 @@
       "atr_entry": 0.0916,
       "score": 91,
       "gain_pct": -0.919,
-      "days_held": 0,
+      "days_held": 1,
       "trailing_active": false
     },
     {
@@ -305,7 +305,7 @@
       "atr_entry": 1.1553,
       "score": 81,
       "gain_pct": 0.694,
-      "days_held": 0,
+      "days_held": 1,
       "trailing_active": false
     },
     {
@@ -327,7 +327,7 @@
       "atr_entry": 1.3884,
       "score": 83,
       "gain_pct": 0.014,
-      "days_held": 0,
+      "days_held": 1,
       "trailing_active": false
     },
     {
@@ -349,7 +349,7 @@
       "atr_entry": 0.686,
       "score": 91,
       "gain_pct": 2.274,
-      "days_held": 0,
+      "days_held": 1,
       "trailing_active": false
     },
     {
@@ -371,7 +371,7 @@
       "atr_entry": 14.7024,
       "score": 83,
       "gain_pct": 1.927,
-      "days_held": 0,
+      "days_held": 1,
       "trailing_active": false
     },
     {
@@ -393,7 +393,7 @@
       "atr_entry": 5.8928,
       "score": 82,
       "gain_pct": 1.653,
-      "days_held": 0,
+      "days_held": 1,
       "trailing_active": false
     },
     {
@@ -415,7 +415,7 @@
       "atr_entry": 1.3547,
       "score": 93,
       "gain_pct": 0.03,
-      "days_held": 0,
+      "days_held": 1,
       "trailing_active": false
     },
     {
@@ -437,7 +437,7 @@
       "atr_entry": 0.6766,
       "score": 89,
       "gain_pct": 0.262,
-      "days_held": 0,
+      "days_held": 1,
       "trailing_active": false
     },
     {
@@ -459,7 +459,7 @@
       "atr_entry": 0.1685,
       "score": 77,
       "gain_pct": 0.0,
-      "days_held": 0,
+      "days_held": 1,
       "trailing_active": false
     },
     {
@@ -481,7 +481,7 @@
       "atr_entry": 3.2436,
       "score": 82,
       "gain_pct": 0.0,
-      "days_held": 0,
+      "days_held": 1,
       "trailing_active": false
     },
     {
@@ -503,7 +503,7 @@
       "atr_entry": 5.4697,
       "score": 81,
       "gain_pct": 0.0,
-      "days_held": 0,
+      "days_held": 1,
       "trailing_active": false
     },
     {
@@ -3807,5 +3807,5 @@
       "trailing_active": false
     }
   ],
-  "updated": "2026-12-18T22:28:24.360987+00:00"
+  "updated": "2026-12-19T01:05:21.611623+00:00"
 }
