@@ -709,6 +709,28 @@
       "nome": "GraniteShares 3x BAC",
       "categoria": "Leva Long",
       "direction": "BUY",
+      "status": "open",
+      "entry_date": "2026-12-25",
+      "entry_price": 8850.0,
+      "current_price": 8850.0,
+      "close_date": null,
+      "close_price": null,
+      "close_reason": null,
+      "initial_stop": 8262.0361,
+      "current_stop": 8262.0361,
+      "max_price": 8850.0,
+      "min_price": 8850.0,
+      "atr_entry": 391.9759,
+      "score": 81,
+      "gain_pct": 0.0,
+      "days_held": 0,
+      "trailing_active": false
+    },
+    {
+      "ticker": "3LBA.L",
+      "nome": "GraniteShares 3x BAC",
+      "categoria": "Leva Long",
+      "direction": "BUY",
       "status": "closed",
       "entry_date": "2026-12-23",
       "entry_price": 8575.0,
@@ -4005,5 +4027,5 @@
       "trailing_active": false
     }
   ],
-  "updated": "2026-12-25T02:06:32.963966+00:00"
+  "updated": "2026-12-25T07:36:24.139802+00:00"
 }
