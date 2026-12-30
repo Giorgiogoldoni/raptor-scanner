@@ -19,7 +19,7 @@
       "atr_entry": 0.0425,
       "score": 95,
       "gain_pct": 1.865,
-      "days_held": 256,
+      "days_held": 257,
       "trailing_active": false
     },
     {
@@ -41,7 +41,7 @@
       "atr_entry": 0.0329,
       "score": 95,
       "gain_pct": 1.585,
-      "days_held": 256,
+      "days_held": 257,
       "trailing_active": false
     },
     {
@@ -107,7 +107,7 @@
       "atr_entry": 0.3064,
       "score": 94,
       "gain_pct": 8.142,
-      "days_held": 27,
+      "days_held": 28,
       "trailing_active": true
     },
     {
@@ -129,7 +129,7 @@
       "atr_entry": 0.4586,
       "score": 96,
       "gain_pct": 2.228,
-      "days_held": 20,
+      "days_held": 21,
       "trailing_active": false
     },
     {
@@ -151,7 +151,7 @@
       "atr_entry": 1.5178,
       "score": 88,
       "gain_pct": 4.452,
-      "days_held": 14,
+      "days_held": 15,
       "trailing_active": true
     },
     {
@@ -173,7 +173,7 @@
       "atr_entry": 0.0916,
       "score": 91,
       "gain_pct": 2.398,
-      "days_held": 11,
+      "days_held": 12,
       "trailing_active": false
     },
     {
@@ -195,7 +195,7 @@
       "atr_entry": 1.3547,
       "score": 69,
       "gain_pct": 0.333,
-      "days_held": 11,
+      "days_held": 12,
       "trailing_active": false
     },
     {
@@ -217,7 +217,7 @@
       "atr_entry": 0.6766,
       "score": 94,
       "gain_pct": 0.917,
-      "days_held": 11,
+      "days_held": 12,
       "trailing_active": false
     },
     {
@@ -239,7 +239,7 @@
       "atr_entry": 0.7261,
       "score": 93,
       "gain_pct": 5.611,
-      "days_held": 7,
+      "days_held": 8,
       "trailing_active": true
     },
     {
@@ -261,7 +261,7 @@
       "atr_entry": 5.488,
       "score": 90,
       "gain_pct": 2.535,
-      "days_held": 6,
+      "days_held": 7,
       "trailing_active": false
     },
     {
@@ -283,7 +283,7 @@
       "atr_entry": 3.1363,
       "score": 92,
       "gain_pct": -0.655,
-      "days_held": 6,
+      "days_held": 7,
       "trailing_active": false
     },
     {
@@ -305,7 +305,7 @@
       "atr_entry": 0.1509,
       "score": 92,
       "gain_pct": 1.483,
-      "days_held": 6,
+      "days_held": 7,
       "trailing_active": false
     },
     {
@@ -327,7 +327,7 @@
       "atr_entry": 7.0882,
       "score": 91,
       "gain_pct": 0.711,
-      "days_held": 6,
+      "days_held": 7,
       "trailing_active": false
     },
     {
@@ -349,7 +349,7 @@
       "atr_entry": 0.6517,
       "score": 91,
       "gain_pct": 1.405,
-      "days_held": 6,
+      "days_held": 7,
       "trailing_active": false
     },
     {
@@ -371,7 +371,7 @@
       "atr_entry": 1.0846,
       "score": 90,
       "gain_pct": 2.463,
-      "days_held": 6,
+      "days_held": 7,
       "trailing_active": false
     },
     {
@@ -393,7 +393,7 @@
       "atr_entry": 0.7333,
       "score": 92,
       "gain_pct": -0.279,
-      "days_held": 6,
+      "days_held": 7,
       "trailing_active": false
     },
     {
@@ -415,7 +415,7 @@
       "atr_entry": 14.7854,
       "score": 91,
       "gain_pct": 0.707,
-      "days_held": 6,
+      "days_held": 7,
       "trailing_active": false
     },
     {
@@ -437,7 +437,7 @@
       "atr_entry": 0.744,
       "score": 88,
       "gain_pct": 0.111,
-      "days_held": 6,
+      "days_held": 7,
       "trailing_active": false
     },
     {
@@ -459,7 +459,7 @@
       "atr_entry": 8.5939,
       "score": 91,
       "gain_pct": 2.23,
-      "days_held": 6,
+      "days_held": 7,
       "trailing_active": false
     },
     {
@@ -481,7 +481,7 @@
       "atr_entry": 0.2777,
       "score": 91,
       "gain_pct": 2.272,
-      "days_held": 5,
+      "days_held": 6,
       "trailing_active": false
     },
     {
@@ -503,7 +503,7 @@
       "atr_entry": 1.238,
       "score": 90,
       "gain_pct": 1.234,
-      "days_held": 5,
+      "days_held": 6,
       "trailing_active": false
     },
     {
@@ -525,7 +525,7 @@
       "atr_entry": 1.0901,
       "score": 94,
       "gain_pct": 0.264,
-      "days_held": 5,
+      "days_held": 6,
       "trailing_active": false
     },
     {
@@ -547,7 +547,7 @@
       "atr_entry": 1.1622,
       "score": 90,
       "gain_pct": 1.271,
-      "days_held": 5,
+      "days_held": 6,
       "trailing_active": false
     },
     {
@@ -569,7 +569,7 @@
       "atr_entry": 0.9464,
       "score": 95,
       "gain_pct": 0.957,
-      "days_held": 5,
+      "days_held": 6,
       "trailing_active": false
     },
     {
@@ -591,7 +591,7 @@
       "atr_entry": 0.7124,
       "score": 90,
       "gain_pct": 1.021,
-      "days_held": 5,
+      "days_held": 6,
       "trailing_active": false
     },
     {
@@ -613,7 +613,7 @@
       "atr_entry": 2.6441,
       "score": 90,
       "gain_pct": 1.057,
-      "days_held": 5,
+      "days_held": 6,
       "trailing_active": false
     },
     {
@@ -635,7 +635,7 @@
       "atr_entry": 9.0704,
       "score": 89,
       "gain_pct": 1.073,
-      "days_held": 5,
+      "days_held": 6,
       "trailing_active": false
     },
     {
@@ -657,7 +657,7 @@
       "atr_entry": 6.3607,
       "score": 84,
       "gain_pct": 0.129,
-      "days_held": 1,
+      "days_held": 2,
       "trailing_active": false
     },
     {
@@ -679,7 +679,7 @@
       "atr_entry": 0.154,
       "score": 90,
       "gain_pct": 0.389,
-      "days_held": 1,
+      "days_held": 2,
       "trailing_active": false
     },
     {
@@ -701,7 +701,7 @@
       "atr_entry": 0.4369,
       "score": 86,
       "gain_pct": -0.331,
-      "days_held": 1,
+      "days_held": 2,
       "trailing_active": false
     },
     {
@@ -723,6 +723,50 @@
       "atr_entry": 1.8196,
       "score": 91,
       "gain_pct": -0.117,
+      "days_held": 2,
+      "trailing_active": false
+    },
+    {
+      "ticker": "XDWH.DE",
+      "nome": "Xtrackers MSCI World Healthcare",
+      "categoria": "Settoriale Mondo",
+      "direction": "BUY",
+      "status": "open",
+      "entry_date": "2026-12-29",
+      "entry_price": 61.99,
+      "current_price": 62.63,
+      "close_date": null,
+      "close_price": null,
+      "close_reason": null,
+      "initial_stop": 60.3306,
+      "current_stop": 60.3306,
+      "max_price": 62.63,
+      "min_price": 61.99,
+      "atr_entry": 0.8297,
+      "score": 85,
+      "gain_pct": 1.032,
+      "days_held": 1,
+      "trailing_active": false
+    },
+    {
+      "ticker": "SXLV.MI",
+      "nome": "SPDR S&P500 Health Care Select Sector",
+      "categoria": "Settoriale USA",
+      "direction": "BUY",
+      "status": "open",
+      "entry_date": "2026-12-29",
+      "entry_price": 52.6,
+      "current_price": 53.35,
+      "close_date": null,
+      "close_price": null,
+      "close_reason": null,
+      "initial_stop": 51.1606,
+      "current_stop": 51.1606,
+      "max_price": 53.35,
+      "min_price": 52.6,
+      "atr_entry": 0.7197,
+      "score": 87,
+      "gain_pct": 1.426,
       "days_held": 1,
       "trailing_active": false
     },
@@ -745,7 +789,7 @@
       "atr_entry": 0.8297,
       "score": 85,
       "gain_pct": 1.032,
-      "days_held": 0,
+      "days_held": 1,
       "trailing_active": false
     },
     {
@@ -767,51 +811,7 @@
       "atr_entry": 0.7197,
       "score": 87,
       "gain_pct": 1.426,
-      "days_held": 0,
-      "trailing_active": false
-    },
-    {
-      "ticker": "XDWH.DE",
-      "nome": "Xtrackers MSCI World Healthcare",
-      "categoria": "Settoriale Mondo",
-      "direction": "BUY",
-      "status": "open",
-      "entry_date": "2026-12-29",
-      "entry_price": 61.99,
-      "current_price": 62.63,
-      "close_date": null,
-      "close_price": null,
-      "close_reason": null,
-      "initial_stop": 60.3306,
-      "current_stop": 60.3306,
-      "max_price": 62.63,
-      "min_price": 61.99,
-      "atr_entry": 0.8297,
-      "score": 85,
-      "gain_pct": 1.032,
-      "days_held": 0,
-      "trailing_active": false
-    },
-    {
-      "ticker": "SXLV.MI",
-      "nome": "SPDR S&P500 Health Care Select Sector",
-      "categoria": "Settoriale USA",
-      "direction": "BUY",
-      "status": "open",
-      "entry_date": "2026-12-29",
-      "entry_price": 52.6,
-      "current_price": 53.35,
-      "close_date": null,
-      "close_price": null,
-      "close_reason": null,
-      "initial_stop": 51.1606,
-      "current_stop": 51.1606,
-      "max_price": 53.35,
-      "min_price": 52.6,
-      "atr_entry": 0.7197,
-      "score": 87,
-      "gain_pct": 1.426,
-      "days_held": 0,
+      "days_held": 1,
       "trailing_active": false
     },
     {
@@ -833,7 +833,7 @@
       "atr_entry": 0.348,
       "score": 88,
       "gain_pct": 0.465,
-      "days_held": 0,
+      "days_held": 1,
       "trailing_active": false
     },
     {
@@ -855,7 +855,7 @@
       "atr_entry": 18.6379,
       "score": 95,
       "gain_pct": 0.14,
-      "days_held": 0,
+      "days_held": 1,
       "trailing_active": false
     },
     {
@@ -877,7 +877,7 @@
       "atr_entry": 3.3219,
       "score": 84,
       "gain_pct": 0.177,
-      "days_held": 0,
+      "days_held": 1,
       "trailing_active": false
     },
     {
@@ -899,7 +899,7 @@
       "atr_entry": 0.2376,
       "score": 93,
       "gain_pct": 0.394,
-      "days_held": 0,
+      "days_held": 1,
       "trailing_active": false
     },
     {
@@ -4203,5 +4203,5 @@
       "trailing_active": false
     }
   ],
-  "updated": "2026-12-29T21:17:10.735436+00:00"
+  "updated": "2026-12-30T00:01:04.005135+00:00"
 }
