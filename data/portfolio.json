@@ -19,7 +19,7 @@
       "atr_entry": 0.0425,
       "score": 95,
       "gain_pct": 1.938,
-      "days_held": 257,
+      "days_held": 258,
       "trailing_active": false
     },
     {
@@ -41,7 +41,7 @@
       "atr_entry": 0.0329,
       "score": 95,
       "gain_pct": 1.639,
-      "days_held": 257,
+      "days_held": 258,
       "trailing_active": false
     },
     {
@@ -107,7 +107,7 @@
       "atr_entry": 0.3064,
       "score": 94,
       "gain_pct": 8.347,
-      "days_held": 28,
+      "days_held": 29,
       "trailing_active": true
     },
     {
@@ -129,7 +129,7 @@
       "atr_entry": 0.4586,
       "score": 96,
       "gain_pct": 2.684,
-      "days_held": 21,
+      "days_held": 22,
       "trailing_active": false
     },
     {
@@ -151,7 +151,7 @@
       "atr_entry": 1.5178,
       "score": 87,
       "gain_pct": 4.486,
-      "days_held": 15,
+      "days_held": 16,
       "trailing_active": true
     },
     {
@@ -173,7 +173,7 @@
       "atr_entry": 0.0916,
       "score": 91,
       "gain_pct": 5.138,
-      "days_held": 12,
+      "days_held": 13,
       "trailing_active": true
     },
     {
@@ -195,7 +195,7 @@
       "atr_entry": 1.3547,
       "score": 91,
       "gain_pct": 0.7,
-      "days_held": 12,
+      "days_held": 13,
       "trailing_active": false
     },
     {
@@ -217,7 +217,7 @@
       "atr_entry": 0.6766,
       "score": 94,
       "gain_pct": 1.214,
-      "days_held": 12,
+      "days_held": 13,
       "trailing_active": false
     },
     {
@@ -239,7 +239,7 @@
       "atr_entry": 0.7261,
       "score": 91,
       "gain_pct": 4.795,
-      "days_held": 8,
+      "days_held": 9,
       "trailing_active": true
     },
     {
@@ -261,7 +261,7 @@
       "atr_entry": 5.488,
       "score": 39,
       "gain_pct": -3.456,
-      "days_held": 7,
+      "days_held": 8,
       "trailing_active": false
     },
     {
@@ -283,7 +283,7 @@
       "atr_entry": 3.1363,
       "score": 92,
       "gain_pct": -0.655,
-      "days_held": 7,
+      "days_held": 8,
       "trailing_active": false
     },
     {
@@ -305,7 +305,7 @@
       "atr_entry": 0.1509,
       "score": 92,
       "gain_pct": 1.534,
-      "days_held": 7,
+      "days_held": 8,
       "trailing_active": false
     },
     {
@@ -327,7 +327,7 @@
       "atr_entry": 7.0882,
       "score": 91,
       "gain_pct": 1.8,
-      "days_held": 7,
+      "days_held": 8,
       "trailing_active": false
     },
     {
@@ -349,7 +349,7 @@
       "atr_entry": 0.6517,
       "score": 90,
       "gain_pct": 0.222,
-      "days_held": 7,
+      "days_held": 8,
       "trailing_active": false
     },
     {
@@ -371,7 +371,7 @@
       "atr_entry": 1.0846,
       "score": 88,
       "gain_pct": 1.345,
-      "days_held": 7,
+      "days_held": 8,
       "trailing_active": false
     },
     {
@@ -393,7 +393,7 @@
       "atr_entry": 0.7333,
       "score": 91,
       "gain_pct": 0.165,
-      "days_held": 7,
+      "days_held": 8,
       "trailing_active": false
     },
     {
@@ -415,7 +415,7 @@
       "atr_entry": 14.7854,
       "score": 91,
       "gain_pct": 0.41,
-      "days_held": 7,
+      "days_held": 8,
       "trailing_active": false
     },
     {
@@ -437,7 +437,7 @@
       "atr_entry": 0.744,
       "score": 91,
       "gain_pct": 0.283,
-      "days_held": 7,
+      "days_held": 8,
       "trailing_active": false
     },
     {
@@ -459,7 +459,7 @@
       "atr_entry": 8.5939,
       "score": 91,
       "gain_pct": 2.832,
-      "days_held": 7,
+      "days_held": 8,
       "trailing_active": false
     },
     {
@@ -481,7 +481,7 @@
       "atr_entry": 0.2777,
       "score": 91,
       "gain_pct": 1.556,
-      "days_held": 6,
+      "days_held": 7,
       "trailing_active": false
     },
     {
@@ -503,7 +503,7 @@
       "atr_entry": 1.238,
       "score": 92,
       "gain_pct": 1.689,
-      "days_held": 6,
+      "days_held": 7,
       "trailing_active": false
     },
     {
@@ -525,7 +525,7 @@
       "atr_entry": 1.0901,
       "score": 94,
       "gain_pct": 1.256,
-      "days_held": 6,
+      "days_held": 7,
       "trailing_active": false
     },
     {
@@ -547,7 +547,7 @@
       "atr_entry": 1.1622,
       "score": 88,
       "gain_pct": 1.168,
-      "days_held": 6,
+      "days_held": 7,
       "trailing_active": false
     },
     {
@@ -569,7 +569,7 @@
       "atr_entry": 0.9464,
       "score": 93,
       "gain_pct": 1.057,
-      "days_held": 6,
+      "days_held": 7,
       "trailing_active": false
     },
     {
@@ -591,7 +591,7 @@
       "atr_entry": 0.7124,
       "score": 91,
       "gain_pct": 1.001,
-      "days_held": 6,
+      "days_held": 7,
       "trailing_active": false
     },
     {
@@ -613,7 +613,7 @@
       "atr_entry": 2.6441,
       "score": 92,
       "gain_pct": 1.632,
-      "days_held": 6,
+      "days_held": 7,
       "trailing_active": false
     },
     {
@@ -635,7 +635,7 @@
       "atr_entry": 9.0704,
       "score": 91,
       "gain_pct": 1.009,
-      "days_held": 6,
+      "days_held": 7,
       "trailing_active": false
     },
     {
@@ -657,7 +657,7 @@
       "atr_entry": 6.3607,
       "score": 83,
       "gain_pct": -1.409,
-      "days_held": 2,
+      "days_held": 3,
       "trailing_active": false
     },
     {
@@ -679,7 +679,7 @@
       "atr_entry": 0.154,
       "score": 90,
       "gain_pct": 0.088,
-      "days_held": 2,
+      "days_held": 3,
       "trailing_active": false
     },
     {
@@ -701,7 +701,7 @@
       "atr_entry": 0.4369,
       "score": 95,
       "gain_pct": 0.276,
-      "days_held": 2,
+      "days_held": 3,
       "trailing_active": false
     },
     {
@@ -723,7 +723,7 @@
       "atr_entry": 1.8196,
       "score": 91,
       "gain_pct": 0.574,
-      "days_held": 2,
+      "days_held": 3,
       "trailing_active": false
     },
     {
@@ -745,7 +745,7 @@
       "atr_entry": 0.348,
       "score": 59,
       "gain_pct": -0.931,
-      "days_held": 1,
+      "days_held": 2,
       "trailing_active": false
     },
     {
@@ -767,7 +767,7 @@
       "atr_entry": 18.6379,
       "score": 95,
       "gain_pct": 1.298,
-      "days_held": 1,
+      "days_held": 2,
       "trailing_active": false
     },
     {
@@ -789,7 +789,7 @@
       "atr_entry": 0.2376,
       "score": 93,
       "gain_pct": 0.148,
-      "days_held": 1,
+      "days_held": 2,
       "trailing_active": false
     },
     {
@@ -811,7 +811,7 @@
       "atr_entry": 0.565,
       "score": 83,
       "gain_pct": -0.234,
-      "days_held": 0,
+      "days_held": 1,
       "trailing_active": false
     },
     {
@@ -833,7 +833,7 @@
       "atr_entry": 3.2823,
       "score": 65,
       "gain_pct": -0.889,
-      "days_held": 0,
+      "days_held": 1,
       "trailing_active": false
     },
     {
@@ -855,7 +855,7 @@
       "atr_entry": 3.0809,
       "score": 90,
       "gain_pct": 0.0,
-      "days_held": 0,
+      "days_held": 1,
       "trailing_active": false
     },
     {
@@ -877,7 +877,7 @@
       "atr_entry": 0.7811,
       "score": 87,
       "gain_pct": 0.0,
-      "days_held": 0,
+      "days_held": 1,
       "trailing_active": false
     },
     {
@@ -899,7 +899,7 @@
       "atr_entry": 3.8435,
       "score": 63,
       "gain_pct": -0.626,
-      "days_held": 0,
+      "days_held": 1,
       "trailing_active": false
     },
     {
@@ -921,7 +921,7 @@
       "atr_entry": 0.346,
       "score": 81,
       "gain_pct": 0.0,
-      "days_held": 0,
+      "days_held": 1,
       "trailing_active": false
     },
     {
@@ -4225,5 +4225,5 @@
       "trailing_active": false
     }
   ],
-  "updated": "2026-12-30T20:47:25.452033+00:00"
+  "updated": "2026-12-31T00:03:13.503720+00:00"
 }
