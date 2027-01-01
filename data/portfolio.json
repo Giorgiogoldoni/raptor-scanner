@@ -250,7 +250,7 @@
       "status": "open",
       "entry_date": "2026-12-23",
       "entry_price": 108.5,
-      "current_price": 104.5,
+      "current_price": 105.25,
       "close_date": null,
       "close_price": null,
       "close_reason": null,
@@ -259,8 +259,8 @@
       "max_price": 111.25,
       "min_price": 108.5,
       "atr_entry": 5.488,
-      "score": 43,
-      "gain_pct": -3.687,
+      "score": 58,
+      "gain_pct": -2.995,
       "days_held": 9,
       "trailing_active": false
     },
@@ -272,7 +272,7 @@
       "status": "open",
       "entry_date": "2026-12-23",
       "entry_price": 91.6,
-      "current_price": 91.075,
+      "current_price": 88.825,
       "close_date": null,
       "close_price": null,
       "close_reason": null,
@@ -281,8 +281,8 @@
       "max_price": 92.375,
       "min_price": 91.6,
       "atr_entry": 3.1363,
-      "score": 91,
-      "gain_pct": -0.573,
+      "score": 85,
+      "gain_pct": -3.029,
       "days_held": 9,
       "trailing_active": false
     },
@@ -4225,5 +4225,5 @@
       "trailing_active": true
     }
   ],
-  "updated": "2027-01-01T08:11:51.675830+00:00"
+  "updated": "2027-01-01T16:05:33.009478+00:00"
 }
