@@ -677,7 +677,7 @@
       "max_price": 8.031,
       "min_price": 7.975,
       "atr_entry": 0.154,
-      "score": 65,
+      "score": 90,
       "gain_pct": 0.088,
       "days_held": 5,
       "trailing_active": false
@@ -4225,5 +4225,5 @@
       "trailing_active": true
     }
   ],
-  "updated": "2027-01-02T00:06:58.768170+00:00"
+  "updated": "2027-01-02T02:27:08.867790+00:00"
 }
